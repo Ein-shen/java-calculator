@@ -35,6 +35,13 @@ public class Calculator {
     JPanel buttonsPanel = new JPanel();
 
 
+    //getting the number to used operator like A + B
+    String A = "0";
+    String operator = null;
+    String B = null;
+
+
+
     
     Calculator () {
         frame.setVisible(true);
@@ -89,6 +96,18 @@ public class Calculator {
 
                     }
                     else if (Arrays.asList(topSymbols).contains(buttonValue)) {
+                        if (buttonValue == "AC") {
+                            clearAll();
+                            displayLabel.setText("0");
+
+                        }
+                        else if (buttonValue  == "+/-" ){
+
+                        }
+                        else if (buttonValue == "%") {
+
+                        }
+
 
                     }
                     else {
@@ -113,6 +132,12 @@ public class Calculator {
             });
 
         }
+    }
+
+    void clearAll() {
+        A = "0";
+        operator = null; 
+        B = null;
     }
 
 
