@@ -58,7 +58,7 @@ public class Calculator {
         displayLabel.setText("0");
         displayLabel.setOpaque(true);
 
-        frame.setVisible(true);
+      
 
         displayPanel.setLayout(new BorderLayout());
         displayPanel.add(displayLabel);
@@ -167,6 +167,7 @@ public class Calculator {
                     }
                 } 
             });
+            frame.setVisible(true);
 
         }
     }
