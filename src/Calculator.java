@@ -64,8 +64,10 @@ public class Calculator {
             String buttonValue = buttonValues[i];
             button.setFont(new Font("Arial", Font.PLAIN, 30));
             button.setText(buttonValue);
+            button.setFocusable(false);
             buttonsPanel.add(button);
             
+
         }
     }
 
