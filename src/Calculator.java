@@ -110,6 +110,9 @@ public class Calculator {
 
                         }
                         else if (buttonValue == "%") {
+                            double numDisplay = Double.parseDouble(displayLabel.getText());
+                            numDisplay /= 100;
+                            displayLabel.setText(removeZeroDecimal(numDisplay));
 
                         }
 
